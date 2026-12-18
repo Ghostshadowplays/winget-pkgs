@@ -1,4 +1,4 @@
-# Automatically updated by the winget bot at 2026/Oct/30
+# Automatically updated by the winget bot at 2026/Dec/17
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: DigitalExtremes.Warframe
@@ -20,6 +20,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://content.warframe.com/dl/Warframe.msi
-  InstallerSha256: D6C37AE5BC98FA4715871C8E7A338E628295CDCF415D225A1E683BEC46111DAE
+  InstallerSha256: E5D0B04857662F94ACC6F841350CD5A596C618680856F56BE512FFE39B98455D
 ManifestType: installer
 ManifestVersion: 1.28.0
